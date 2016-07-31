@@ -17,3 +17,9 @@
 * AngularJS  
 * Windows: MVC.Net
 
+
+#Database Language  
+
+* MySQL
+* MongoDB
+* Oracle
