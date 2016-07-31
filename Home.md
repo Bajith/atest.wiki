@@ -18,7 +18,7 @@
 * Windows: MVC.Net
 
 
-#Database Language  
+#Database Languages  
 
 * MySQL
 * MongoDB
